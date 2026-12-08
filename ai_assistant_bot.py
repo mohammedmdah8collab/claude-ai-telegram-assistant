@@ -250,7 +250,7 @@ class AIProviders:
         self.models = {
             "openai": os.getenv("OPENAI_MODEL", "gpt-4o-mini"),
             "claude": os.getenv("ANTHROPIC_MODEL", "claude-3-5-haiku-latest"),
-            "gemini": os.getenv("GEMINI_MODEL", "gemini-2.0-flash"),
+            "gemini": os.getenv("GEMINI_MODEL", "gemini-3.8-flash"), 
             "deepseek": os.getenv("DEEPSEEK_MODEL", "deepseek-chat"),
         }
 
